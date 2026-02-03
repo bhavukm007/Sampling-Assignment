@@ -1,0 +1,6 @@
+Model,Best Sampling,Accuracy (%)
+M1,Sampling4,93.52
+M2,Sampling1,99.35
+M3,Sampling1,100.0
+M4,Sampling1,75.82
+M5,Sampling4,97.61
